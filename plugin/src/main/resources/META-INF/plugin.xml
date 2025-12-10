@@ -1,0 +1,66 @@
+<idea-plugin>
+    <id>com.example.ai.code.detector</id>
+    <name>AI Code Detector</name>
+    <vendor email="you@example.com" url="https://example.com">Example</vendor>
+
+    <description>Detect likely AI-generated code in the editor (indicator only).</description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <editorFactoryListener implementation="com.example.aidetector.EditorListener"/>
+    </extensions>
+
+    <actions>
+        <group id="AiDetectorGroup" text="AI Detector"/>
+        <action id="AiDetector.Settings" class="com.example.aidetector.OpenSettingsAction" text="AI Detector Settings"/>
+
+    </actions>
+
+    <actions>
+        <action id="CodeStatsReportAction"
+                class="com.example.aidetector.ShowReportAction"
+                text="Code Stats Report"
+                description="Shows AI vs Copy-Pasted code percentage">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+
+        <action id="AIGenerationParserAction"
+                class="com.example.aidetector.AIGenerationParserAction"
+                text="Sync AI Generation"
+                description="Sync any generated code from AI">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+
+    <actions>
+        <!-- Context menu group -->
+        <action id="CodeStats.ContextGroup"
+                class="com.example.aidetector.CodeStatsGroup"
+                text="Code Stats"
+                popup="true">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
+
+        <!-- Mark as AI -->
+        <action id="CodeStats.MarkAI"
+                class="com.example.aidetector.MarkAIAction"
+                text="Mark as AI Generated"/>
+
+        <!-- Mark as Copy Pasted -->
+        <action id="CodeStats.MarkCopy"
+                class="com.example.aidetector.MarkCopyPastedAction"
+                text="Mark as Copy Pasted"/>
+
+        <!-- Show Report -->
+        <action id="CodeStats.ShowReport"
+                class="com.example.aidetector.ShowReportAction"
+                text="Show Code Stats Report"/>
+    </actions>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <projectConfigurable
+                displayName="AI Detector Settings"
+                instance="com.example.aidetector.PluginSettingsConfigurable"/>
+    </extensions>
+</idea-plugin>

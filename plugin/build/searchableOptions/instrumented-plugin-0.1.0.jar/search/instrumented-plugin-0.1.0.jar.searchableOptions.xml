@@ -1,0 +1,43 @@
+<options>
+  <configurable id="preferences.keymap" configurable_name="Keymap">
+    <option name="ai" path="ActionManager" hit="AI Detector Settings" />
+    <option name="detector" path="ActionManager" hit="AI Detector Settings" />
+    <option name="settings" path="ActionManager" hit="AI Detector Settings" />
+    <option name="code" path="ActionManager" hit="Code Stats" />
+    <option name="stats" path="ActionManager" hit="Code Stats" />
+    <option name="ai" path="ActionManager" hit="Mark as AI Generated" />
+    <option name="as" path="ActionManager" hit="Mark as AI Generated" />
+    <option name="generated" path="ActionManager" hit="Mark as AI Generated" />
+    <option name="mark" path="ActionManager" hit="Mark as AI Generated" />
+    <option name="as" path="ActionManager" hit="Mark as Copy Pasted" />
+    <option name="copy" path="ActionManager" hit="Mark as Copy Pasted" />
+    <option name="mark" path="ActionManager" hit="Mark as Copy Pasted" />
+    <option name="pasted" path="ActionManager" hit="Mark as Copy Pasted" />
+    <option name="report" path="ActionManager" hit="Show Report" />
+    <option name="show" path="ActionManager" hit="Show Report" />
+    <option name="ai" path="ActionManager" hit="Shows AI vs Copy-Pasted code percentage" />
+    <option name="code" path="ActionManager" hit="Shows AI vs Copy-Pasted code percentage" />
+    <option name="copy-pasted" path="ActionManager" hit="Shows AI vs Copy-Pasted code percentage" />
+    <option name="percentage" path="ActionManager" hit="Shows AI vs Copy-Pasted code percentage" />
+    <option name="shows" path="ActionManager" hit="Shows AI vs Copy-Pasted code percentage" />
+    <option name="vs" path="ActionManager" hit="Shows AI vs Copy-Pasted code percentage" />
+    <option name="ai" path="ActionManager" hit="Sync AI Generation" />
+    <option name="generation" path="ActionManager" hit="Sync AI Generation" />
+    <option name="sync" path="ActionManager" hit="Sync AI Generation" />
+    <option name="ai" path="ActionManager" hit="Sync any generated code from AI" />
+    <option name="any" path="ActionManager" hit="Sync any generated code from AI" />
+    <option name="code" path="ActionManager" hit="Sync any generated code from AI" />
+    <option name="from" path="ActionManager" hit="Sync any generated code from AI" />
+    <option name="generated" path="ActionManager" hit="Sync any generated code from AI" />
+    <option name="sync" path="ActionManager" hit="Sync any generated code from AI" />
+  </configurable>
+  <configurable id="com.example.aidetector.PluginSettingsConfigurable" configurable_name="AI Detector Settings">
+    <option name="ai" hit="AI Detector Settings" />
+    <option name="detector" hit="AI Detector Settings" />
+    <option name="settings" hit="AI Detector Settings" />
+    <option name="idea" hit="Path to idea.log:" />
+    <option name="log" hit="Path to idea.log:" />
+    <option name="path" hit="Path to idea.log:" />
+    <option name="to" hit="Path to idea.log:" />
+  </configurable>
+</options>
